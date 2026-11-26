@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aula Musical Digital</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f3f5fb;color:#243047;line-height:1.6}
+header{background:#172554;color:white;text-align:center;padding:25px}
+nav{background:#253b72;padding:12px;display:flex;gap:15px;overflow-x:auto}
+nav a{color:white;text-decoration:none;white-space:nowrap}
+.hero{background:linear-gradient(135deg,#3730a3,#7c3aed);color:white;text-align:center;padding:45px 18px}
+.hero h2{font-size:27px;margin-bottom:12px}
+button{cursor:pointer;border:0;border-radius:9px;padding:11px 16px;background:#4338ca;color:white;margin-top:10px}
+.hero button{background:#facc15;color:#172554;font-weight:bold}
+.container{max-width:950px;margin:auto;padding:22px 15px}
+h2.section{color:#3730a3;text-align:center;margin:30px 0 18px}
+.card{background:white;border-radius:14px;padding:20px;margin-bottom:17px;box-shadow:0 3px 12px #0001}
+.card h3{color:#4338ca;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:15px}
+.note{background:#e8eaff;border-radius:10px;padding:15px;text-align:center}
+.note b{display:block;font-size:25px;color:#3730a3}
+.example{background:#eef2ff;border-left:4px solid #4338ca;padding:13px;margin-top:13px}
+.staff{background:white;padding:12px;border-radius:10px;overflow:hidden;margin:15px 0}
+.staff svg{width:100%;height:auto}
+.quiz button{display:block;width:100%;text-align:left;background:#eef2ff;color:#243047;border:1px solid #ccd2ed;margin:8px 0}
+#result{font-weight:bold;margin-top:12px}
+footer{background:#172554;color:white;text-align:center;padding:25px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🎵 AULA MUSICAL DIGITAL</h1>
+<p>Aprendamos música de una manera divertida</p>
+</header>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#notas">Notas</a>
+<a href="#pentagrama">Pentagrama</a>
+<a href="#claves">Claves</a>
+<a href="#figuras">Figuras</a>
+<a href="#ritmo">Ritmo</a>
+<a href="#melodia">Melodía</a>
+<a href="#armonia">Armonía</a>
+<a href="#evaluacion">Evaluación</a>
+</nav>
+
+<section class="hero" id="inicio">
+<h2>¡Bienvenido! Aprenderemos teoría musical básica 🎼</h2>
+<p>Descubre el maravilloso mundo de la música. Aprende las notas musicales, el pentagrama, las claves, los compases, el ritmo, la melodía y la armonía.</p>
+<button onclick="document.getElementById('notas').scrollIntoView({behavior:'smooth'})">COMENZAR A APRENDER</button>
+</section>
+
+<main class="container">
+
+<section id="notas">
+<h2 class="section">1. Las notas musicales</h2>
+<div class="card">
+<h3>¿Qué son las notas musicales?</h3>
+<p>Son los nombres que utilizamos para representar los diferentes sonidos musicales. En la música occidental utilizamos siete notas naturales:</p>
+<div class="grid">
+<div class="note"><b>DO</b>C</div>
+<div class="note"><b>RE</b>D</div>
+<div class="note"><b>MI</b>E</div>
+<div class="note"><b>FA</b>F</div>
+<div class="note"><b>SOL</b>G</div>
+<div class="note"><b>LA</b>A</div>
+<div class="note"><b>SI</b>B</div>
+</div>
+<div class="example">¿Sabías que? Después de SI comienza nuevamente DO, en una octava superior.</div>
+</div>
+</section>
+
+<section id="pentagrama">
+<h2 class="section">2. El pentagrama</h2>
+<div class="card">
+<h3>¿Qué es el pentagrama?</h3>
+<p>Es el conjunto de cinco líneas horizontales y cuatro espacios donde escribimos las notas musicales. Las líneas y espacios se cuentan desde abajo hacia arriba.</p>
+<div class="staff">
+<svg viewBox="0 0 340 150">
+<g stroke="#222" stroke-width="2">
+<path d="M20 35 H320 M20 55 H320 M20 75 H320 M20 95 H320 M20 115 H320"/>
+</g>
+<g fill="#4338ca" font-size="12">
+<text x="5" y="38">5</text><text x="5" y="58">4</text><text x="5" y="78">3</text><text x="5" y="98">2</text><text x="5" y="118">1</text>
+</g>
+<g fill="#111" font-size="17">
+<text x="80" y="130">DO</text><text x="130" y="110">RE</text><text x="175" y="90">MI</text><text x="220" y="70">FA</text><text x="270" y="50">SOL</text>
+</g>
+<g fill="#4338ca">
+<ellipse cx="95" cy="125" rx="7" ry="4"/><ellipse cx="145" cy="105" rx="7" ry="4"/><ellipse cx="190" cy="85" rx="7" ry="4"/><ellipse cx="235" cy="65" rx="7" ry="4"/><ellipse cx="285" cy="45" rx="7" ry="4"/>
+</g>
+</svg>
+</div>
+<div class="example">Recuerda: las notas pueden colocarse sobre las líneas o dentro de los espacios.</div>
+</div>
+</section>
+
+<section id="claves">
+<h2 class="section">3. Las claves musicales</h2>
+<div class="card">
+<h3>¿Qué son las claves?</h3>
+<p>Son signos que se colocan al inicio del pentagrama para indicar la posición y el nombre de las notas.</p>
+<div class="grid">
+<div class="note"><b>𝄞</b>Clave de Sol</div>
+<div class="note"><b>𝄢</b>Clave de Fa</div>
+</div>
+<div class="example"><b>Clave de Sol:</b> se coloca en la segunda línea del pentagrama.<br><b>Clave de Fa:</b> se coloca en la cuarta línea.</div>
+</div>
+</section>
+
+<section id="figuras">
+<h2 class="section">4. Figuras y silencios musicales</h2>
+<div class="card">
+<h3>Duración de los sonidos</h3>
+<p>Las figuras musicales representan cuánto tiempo debe durar un sonido. En un compás de 4/4 sus valores habituales son:</p>
+<div class="grid">
+<div class="note"><b>𝅝</b>Redonda<br>4 tiempos</div>
+<div class="note"><b>𝅗𝅥</b>Blanca<br>2 tiempos</div>
+<div class="note"><b>♩</b>Negra<br>1 tiempo</div>
+<div class="note"><b>♫</b>Corchea<br>1/2 tiempo</div>
+</div>
+<div class="example">Los silencios representan pausas en la música y tienen valores equivalentes a las figuras musicales.</div>
+</div>
+</section>
+
+<section id="ritmo">
+<h2 class="section">5. El ritmo y los compases</h2>
+<div class="card">
+<h3>El ritmo</h3>
+<p>Es la organización de los sonidos y silencios en el tiempo. Nos permite reconocer pulsaciones, acentos y diferentes patrones musicales.</p>
+<h3>¿Qué es el compás?</h3>
+<p>Es la división de la música en grupos regulares de tiempos. Se representa mediante una fracción al inicio de la partitura.</p>
+<div class="grid">
+<div class="note"><b>2/4</b>Dos tiempos</div>
+<div class="note"><b>3/4</b>Tres tiempos</div>
+<div class="note"><b>4/4</b>Cuatro tiempos</div>
+</div>
+<div class="example">Ejemplo: en un compás de 4/4 podemos utilizar cuatro negras, porque cada negra equivale a un tiempo.</div>
+</div>
+</section>
+
+<section id="melodia">
+<h2 class="section">6. La melodía</h2>
+<div class="card">
+<h3>¿Qué es la melodía?</h3>
+<p>Es una sucesión organizada de sonidos de diferentes alturas que forman una idea musical. Es aquello que generalmente podemos cantar o tararear de una canción.</p>
+<div class="example">Ejemplo: DO – RE – MI – FA – SOL – FA – MI – RE – DO.</div>
+</div>
+</section>
+
+<section id="armonia">
+<h2 class="section">7. La armonía</h2>
+<div class="card">
+<h3>¿Qué es la armonía?</h3>
+<p>Es la combinación de dos o más sonidos que se producen simultáneamente y generan acordes y acompañamientos musicales.</p>
+<div class="example">Ejemplo: los acordes de DO mayor, FA mayor y SOL mayor pueden acompañar una melodía.</div>
+</div>
+</section>
+
+<section id="evaluacion">
+<h2 class="section">8. Comprueba lo aprendido</h2>
+<div class="card quiz">
+<h3>Pregunta 1: ¿Cuántas notas musicales naturales existen?</h3>
+<button onclick="answer(0, this)">A. Cinco</button>
+<button onclick="answer(1, this)">B. Siete</button>
+<button onclick="answer(0, this)">C. Diez</button>
+<p id="result"></p>
+<button onclick="nextQuestion()">Siguiente pregunta</button>
+</div>
+</section>
+
+</main>
+
+<footer>
+<h3>🎵 AULA MUSICAL DIGITAL</h3>
+<p>Aprender música es descubrir nuevas formas de expresión.</p>
+<p>Recurso educativo de teoría musical básica.</p>
+</footer>
+
+<script>
+let question = 0;
+let score = 0;
+
+const questions = [
+{
+text:"¿Cuántas notas musicales naturales existen?",
+options:["Cinco","Siete","Diez"],
+correct:1
+},
+{
+text:"¿Cuántas líneas tiene el pentagrama?",
+options:["Cuatro","Cinco","Seis"],
+correct:1
+},
+{
+text:"¿Qué indica la clave de Sol?",
+options:["La posición de las notas","La velocidad","El volumen"],
+correct:0
+},
+{
+text:"¿Cuántos tiempos tiene un compás de 3/4?",
+options:["Dos","Tres","Cuatro"],
+correct:1
+},
+{
+text:"¿Qué es la melodía?",
+options:["Una pausa","Una sucesión de sonidos","Un silencio"],
+correct:1
+}
+];
+
+function answer(option, button) {
+const q = questions[question];
+const buttons = document.querySelectorAll(".quiz button");
+if(button.dataset.done === "yes") return;
+
+button.dataset.done = "yes";
+
+if(option === q.correct) {
+score++;
+document.getElementById("result").textContent = "¡Correcto! Muy bien. 🎉";
+} else {
+document.getElementById("result").textContent = "Respuesta incorrecta. La respuesta era: " + q.options[q.correct];
+}
+buttons.forEach(b => {
+if(b.textContent.startsWith("A.") || b.textContent.startsWith("B.") || b.textContent.startsWith("C.")) b.disabled = true;
+});
+}
+
+function nextQuestion() {
+question++;
+const quiz = document.querySelector(".quiz");
+if(question >= questions.length) {
+quiz.innerHTML = "<h3>¡Evaluación terminada!</h3><p>Tu puntuación es: "+score+" de "+questions.length+"</p><button onclick='location.reload()'>Volver a comenzar</button>";
+return;
+}
+const q = questions[question];
+quiz.innerHTML = "<h3>Pregunta "+(question+1)+": "+q.text+"</h3>";
+q.options.forEach((option,i) => {
+const letter = ["A","B","C"][i];
+const b = document.createElement("button");
+b.textContent = letter+". "+option;
+b.onclick = () => answer(i,b);
+quiz.appendChild(b);
+});
+const result = document.createElement("p");
+result.id = "result";
+quiz.appendChild(result);
+const next = document.createElement("button");
+next.textContent = "Siguiente pregunta";
+next.onclick = nextQuestion;
+quiz.appendChild(next);
+}
+</script>
+
+</body>
+</html>
